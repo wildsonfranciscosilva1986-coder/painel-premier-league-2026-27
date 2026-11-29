@@ -1,6 +1,6 @@
 {
-  "cutoff_brt": "2026-11-28T14:29:12.421336-03:00",
-  "source_checked_at_brt": "2026-11-28T14:29:12.421336-03:00",
-  "results_through": "2026-11-28",
+  "cutoff_brt": "2026-11-29T14:44:04.477012-03:00",
+  "source_checked_at_brt": "2026-11-29T14:44:04.477012-03:00",
+  "results_through": "2026-11-29",
   "snapshot_note": "Retrieved via official Premier League matchweek and standings APIs; only API FullTime fixtures contribute scores."
 }
