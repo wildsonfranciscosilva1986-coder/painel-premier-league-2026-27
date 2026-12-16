@@ -1,4 +1,4 @@
-Premier League 2026/27 validation — cutoff 2026-12-16T01:16:36.108569-03:00
+Premier League 2026/27 validation — cutoff 2026-12-16T16:24:42.768813-03:00
 Coverage: 380/380 official fixtures; 38 matchweeks × 10; 20 clubs; unique fixture keys and official match IDs.
 Statuses: 150 confirmed final scores; 230 unstarted/live slots have no score in calculations.
 Official standings reconciliation: PASS all 20 clubs across played, W-D-L, goals for/against and points.
