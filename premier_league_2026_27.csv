@@ -149,16 +149,16 @@
 15,2026-12-12,15:00,GMT,Liverpool,0,0,Leeds United,finished,2645342
 15,2026-12-12,17:30,GMT,Manchester City,3,3,Chelsea,finished,2645343
 15,2026-12-13,14:00,GMT,Sunderland,2,2,Nottingham Forest,finished,2645344
-16,2026-12-19,15:00,GMT,Bournemouth,,,Coventry City,scheduled,2645345
+16,2026-12-19,15:00,GMT,Bournemouth,1,1,Coventry City,finished,2645345
 16,2026-12-20,16:30,GMT,Arsenal,,,Manchester United,scheduled,2645346
 16,2026-12-19,12:30,GMT,Brentford,1,4,Newcastle United,finished,2645347
-16,2026-12-20,14:00,GMT,Brighton and Hove Albion,,,Ipswich Town,scheduled,2645348
+16,2026-12-20,14:00,GMT,Brighton and Hove Albion,,,Ipswich Town,live,2645348
 16,2026-12-21,20:00,GMT,Chelsea,,,Aston Villa,scheduled,2645349
-16,2026-12-19,15:00,GMT,Leeds United,,,Fulham,scheduled,2645350
-16,2026-12-19,17:30,GMT,Liverpool,,,Tottenham Hotspur,scheduled,2645351
-16,2026-12-19,15:00,GMT,Manchester City,,,Hull City,scheduled,2645352
-16,2026-12-20,14:00,GMT,Nottingham Forest,,,Everton,scheduled,2645353
-16,2026-12-20,14:00,GMT,Sunderland,,,Crystal Palace,scheduled,2645354
+16,2026-12-19,15:00,GMT,Leeds United,3,0,Fulham,finished,2645350
+16,2026-12-19,17:30,GMT,Liverpool,2,1,Tottenham Hotspur,finished,2645351
+16,2026-12-19,15:00,GMT,Manchester City,2,1,Hull City,finished,2645352
+16,2026-12-20,14:00,GMT,Nottingham Forest,,,Everton,live,2645353
+16,2026-12-20,14:00,GMT,Sunderland,,,Crystal Palace,live,2645354
 17,2026-12-26,12:30,GMT,Aston Villa,,,Leeds United,scheduled,2645355
 17,2026-12-27,14:00,GMT,Coventry City,,,Chelsea,scheduled,2645356
 17,2026-12-27,19:00,GMT,Crystal Palace,,,Arsenal,scheduled,2645357
